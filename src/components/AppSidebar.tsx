@@ -10,7 +10,7 @@ const navItems = [
   { title: "Mind Maps", url: "/mind-maps", icon: Brain },
   { title: "Short Notes", url: "/short-notes", icon: BookOpen },
   { title: "Tests", url: "/tests", icon: ClipboardCheck },
-  { title: "Teaching Module", url: "/", icon: GraduationCap },
+  { title: "Teaching Module", url: "/teaching", icon: GraduationCap },
   { title: "Review & Analysis", url: "/review", icon: BarChart3 },
 ];
 

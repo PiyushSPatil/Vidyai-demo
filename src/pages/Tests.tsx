@@ -21,7 +21,7 @@ const Tests = () => {
   // 🔴 AUTO REDIRECT WHEN PAGE LOADS
   useEffect(() => {
     window.location.href =
-      "https://subaru-casting-fellow-trip.trycloudflare.com/";
+      "https://summit-brave-bean-geo.trycloudflare.com/";
   }, []);
 
   return (
